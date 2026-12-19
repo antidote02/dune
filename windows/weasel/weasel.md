@@ -22,8 +22,8 @@
     * `installation.yaml`  
     `C:\Users\a1729\AppData\Roaming\Rime\installation.yaml`
         ```
-        installation_id: "DESKTOP-S4GBLV2"
-        sync_dir: 'D:\RimeSync'
+        installation_id: "desktop-egbrndr"
+        sync_dir: "d:\\rimesync"
     * `rime_frost.dict.yaml`  
     `C:\Users\a1729\AppData\Roaming\Rime\rime_frost.dict.yaml`
         ```
