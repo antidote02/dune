@@ -1,41 +1,41 @@
 ## 小狼毫
 * 新建`RimeSync`  
-`C:\RimeSync`
+`D:\RimeSync`
 * `坚果云` [[www.jianguoyun.com]](https://www.jianguoyun.com/s/downloads)
 * ***`PowerShell`***
     ```
-    cd C:\Users\a1729\AppData\Roaming
+    cd c:\users\a1729\appdata\roaming
     git clone https://github.com/gaboolic/rime-frost Rime
     ```
 * `小狼毫` [[github.com]](https://github.com/rime/weasel/releases)
 * `
 * 编辑
     * `custom_phrase.txt`  
-    `C:\Users\a1729\AppData\Roaming\Rime\custom_phrase.txt`
+    `c:\users\a1729\appdata\roaming\rime\custom_phrase.txt`
         ```
         a1729304580@gmail.com	ph	3
     * `default.custom.yaml`  
-    `C:\Users\a1729\AppData\Roaming\Rime\default.custom.yaml`
+    `c:\users\a1729\appdata\roaming\rime\default.custom.yaml`
         ```
         patch:
           menu/page_size: 5
     * `installation.yaml`  
-    `C:\Users\a1729\AppData\Roaming\Rime\installation.yaml`
+    `c:\users\a1729\appdata\roaming\rime\installation.yaml`
         ```
         installation_id: "desktop-egbrndr"
         sync_dir: "d:\\rimesync"
     * `rime_frost.dict.yaml`  
-    `C:\Users\a1729\AppData\Roaming\Rime\rime_frost.dict.yaml`
+    `c:\users\a1729\appdata\roaming\rime\rime_frost.dict.yaml`
         ```
         import_tables:
           - cn_dicts/tencent
     * `weasel.yaml` [[hero20072.github.io]](https://hero20072.github.io/edit4weasel/)  
-    `C:\Program Files\Rime\weasel-0.17.4\data\weasel.yaml`  
+    `c:\program files\rime\weasel-0.18\data\weasel.yaml`  
      `weasel.yaml`重命名`weasel.yaml.bak`
     * `万象语法模型` [[github.com]](https://github.com/amzxyz/RIME-LMDG/releases/tag/LTS)  
-    `C:\Users\a1729\AppData\Roaming\Rime\wanxiang-lts-zh-hans.gram`
+    `c:\users\a1729\appdata\roaming\rime\wanxiang-lts-zh-hans.gram`
     * 新建`rime_frost.custom.yaml`  
-    `C:\Users\a1729\AppData\Roaming\Rime\rime_frost.custom.yaml`
+    `c:\users\a1729\appdata\roaming\rime\rime_frost.custom.yaml`
         ```
         patch:
           grammar:
